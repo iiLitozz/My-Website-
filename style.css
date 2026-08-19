@@ -1,0 +1,117 @@
+:root {
+  --ink: #17201d;
+  --cream: #f4f0e8;
+  --green: #296b52;
+  --lime: #c9f27b;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a { color: inherit; }
+
+.hero {
+  min-height: 90vh;
+  padding: 0 7vw;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(201, 242, 123, .5), transparent 25%),
+    var(--cream);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(23, 32, 29, .2);
+}
+
+.logo { font-weight: 800; text-decoration: none; }
+.nav-links { display: flex; gap: 1.5rem; }
+.nav-links a { text-decoration: none; }
+.nav-links a:hover { color: var(--green); }
+
+.intro {
+  max-width: 850px;
+  padding: 18vh 0 12vh;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+h1, h2, h3 { line-height: 1.05; margin-top: 0; }
+h1 { font-size: clamp(3.3rem, 9vw, 7.5rem); margin-bottom: 1.5rem; }
+h1 span { color: var(--green); }
+h2 { font-size: clamp(2rem, 5vw, 4rem); }
+.intro-text { max-width: 620px; font-size: 1.2rem; }
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .85rem 1.2rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover { transform: translateY(-2px); }
+
+.section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  padding: 8rem 7vw;
+  border-top: 1px solid rgba(23, 32, 29, .2);
+}
+
+.section > p { max-width: 600px; font-size: 1.15rem; }
+.stacked { display: block; background: white; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.card {
+  min-height: 230px;
+  padding: 2rem;
+  border-radius: 18px;
+  background: var(--cream);
+}
+
+.card span { color: var(--green); font-weight: 800; }
+.card h3 { margin-top: 3rem; font-size: 1.5rem; }
+
+footer {
+  padding: 7rem 7vw 2rem;
+  background: var(--green);
+  color: white;
+}
+
+footer h2 { max-width: 700px; }
+.light { background: var(--lime); color: var(--ink); }
+.copyright { margin-top: 6rem; font-size: .85rem; opacity: .8; }
+
+@media (max-width: 700px) {
+  .nav-links { gap: .8rem; font-size: .88rem; }
+  .intro { padding-top: 14vh; }
+  .section, .cards { grid-template-columns: 1fr; }
+  .section { gap: 1rem; padding-top: 5rem; padding-bottom: 5rem; }
+}
